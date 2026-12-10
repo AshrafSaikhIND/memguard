@@ -1,4 +1,4 @@
-# memguard-runtime
+# memguard
 
 A memory-aware runtime and shared model server supervisor for macOS (Apple Silicon), wrapping `llama-server` with real-time memory telemetry, lifecycle management, and pressure-spike benchmarking.
 
@@ -55,4 +55,4 @@ cargo run -p memguard-supervisor
 
 ## License
 
-Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+Licensed under [Apache-2.0](LICENSE-APACHE).
